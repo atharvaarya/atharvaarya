@@ -1,0 +1,13 @@
+ticket_id,agent,team,channel,handle_minutes,resolved,csat
+T001,A01,North,Chat,8,Yes,5
+T002,A02,North,Voice,12,Yes,4
+T003,A03,South,Chat,10,No,2
+T004,A01,North,Voice,7,Yes,5
+T005,A04,South,Chat,15,Yes,4
+T006,A03,South,Voice,13,No,3
+T007,A02,North,Chat,9,Yes,5
+T008,A04,South,Voice,11,Yes,4
+T009,A01,North,Chat,6,Yes,5
+T010,A03,South,Chat,14,No,2
+T011,A02,North,Voice,10,Yes,4
+T012,A04,South,Voice,12,Yes,3
