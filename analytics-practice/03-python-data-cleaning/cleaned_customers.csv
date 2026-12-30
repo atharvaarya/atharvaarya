@@ -1,0 +1,10 @@
+customer_id,region,age,spend
+C001,North,27.0,1000.0
+C002,South,31.0,1250.0
+C003,West,29.0,900.0
+C004,East,29.0,1100.0
+C005,North,29.0,1800.0
+C006,South,33.0,1400.0
+C007,West,25.0,
+C008,East,28.0,800.0
+C009,North,36.0,2000.0
