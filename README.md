@@ -22,9 +22,9 @@ I'm a Computer Science engineering graduate transitioning into Data Analytics af
 
 | Project | Tools | Business focus |
 | :--- | :--- | :--- |
-| Retail Sales Analysis | SQL · SQLite | Revenue by region and product, monthly growth |
-| Contact Center KPI Dashboard | Excel | Resolution rate, handle time, CSAT |
-| Customer Data Quality | Python · pandas | Deduplication, missing values, summaries |
+| [Retail Sales Analysis](analytics-practice/01-sql-sales-analysis/) | SQL · SQLite | Revenue by region and product, monthly growth |
+| [Contact Center KPI Dashboard](analytics-practice/02-excel-support-dashboard/) | Excel | Resolution rate, handle time, CSAT |
+| [Customer Data Quality](analytics-practice/03-python-data-cleaning/) | Python · pandas | Deduplication, missing values, summaries |
 
 These are AI-assisted learning projects using synthetic data, with reproducible steps and interview questions. I'm using them to strengthen my hands-on analytical skills.
 
@@ -37,6 +37,6 @@ These are AI-assisted learning projects using synthetic data, with reproducible 
 
 ## 🤝 Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/atharvaarya/)
+[LinkedIn](https://www.linkedin.com/in/atharvaarya/) · [SQL practice project post](https://www.linkedin.com/feed/update/urn:li:activity:7544151776321499136/)
 
 Interested in opportunities where data helps teams improve decisions, reporting and customer experiences.
