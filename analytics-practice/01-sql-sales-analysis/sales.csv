@@ -1,0 +1,13 @@
+order_id,order_date,region,product,quantity,unit_price
+101,2026-10-03,North,Laptop Stand,4,1000
+102,2026-10-05,South,Mouse,8,500
+103,2026-10-12,North,Keyboard,3,1500
+104,2026-10-20,West,Mouse,6,500
+105,2026-11-02,North,Laptop Stand,5,1000
+106,2026-11-04,East,Keyboard,4,1500
+107,2026-11-09,South,Mouse,10,500
+108,2026-11-18,West,Laptop Stand,3,1000
+109,2026-12-01,North,Keyboard,5,1500
+110,2026-12-04,East,Mouse,12,500
+111,2026-12-12,South,Laptop Stand,6,1000
+112,2026-12-20,West,Keyboard,4,1500
