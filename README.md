@@ -1,44 +1,42 @@
-<h1 align="center">Hi, I'm Atharva Arya 👋</h1>
-<p align="center"><strong>Aspiring Data Analyst | Excel · SQL · Power BI · Python</strong></p>
-<p align="center">Delhi NCR, India · Open to entry-level analytics and reporting roles</p>
+<p align="center"><img src="analytics-banner.svg" alt="Atharva Arya | Aspiring Data Analyst" width="100%"></p>
+
+<p align="center"><strong>Computer Science Graduate · Career Transition into Data Analytics</strong><br>Delhi NCR, India · Open to entry-level analytics and reporting roles</p>
 
 ---
 
-## About me
-I'm a Computer Science engineering graduate transitioning into Data Analytics after 4+ years of professional experience in process training, customer service, quality monitoring and business development.
+## 👋 About me
+I'm a Computer Science engineering graduate transitioning into Data Analytics after 4+ years of professional experience in process training, customer service, quality monitoring and business development. My background helps me understand operational metrics, business questions and stakeholder communication.
 
-My previous work taught me how to use operational metrics, communicate insights, and improve processes. Now I'm building a dedicated analytics portfolio through structured learning, hands-on practice and business-focused projects.
+## 📊 Analytics toolkit
 
-## Technical toolkit
+| Data preparation | Analysis | Visualization & BI |
+| :--- | :--- | :--- |
+| Excel · Power Query | SQL · Python (pandas) | Power BI · Tableau |
+| Data validation · Cleaning | EDA · Descriptive statistics | PivotTables · KPIs · Dashboards |
 
-| Area | Tools & topics |
-| --- | --- |
-| Data cleaning & analysis | Excel, SQL, Python (pandas) |
-| Business intelligence | Power BI, Tableau, Power Query |
-| Reporting & storytelling | PivotTables, KPIs, dashboards, data visualization |
-| Analytical skills | Data validation, exploratory analysis, descriptive statistics |
-| Business systems | Salesforce CRM, operational reporting |
+**Business systems:** Salesforce CRM · Operational reporting
 
-## Data analytics portfolio
+## 🧪 Portfolio practice lab
 
-I am organizing my learning projects and publishing them with reproducible steps, sample data and clear business insights.
+[Download the complete starter projects](Atharva_Analytics_Portfolio_Starter.zip) — datasets, queries, workbook, scripts, README and interview exercises.
 
-| Project | Tools | Focus |
-| --- | --- | --- |
-| Customer Data Cleanup | SQL · Excel | Duplicates, missing values, validation |
-| Sales Performance Dashboard | Power BI · Excel | Revenue trends and KPI reporting |
-| BPO Operations Analytics | Excel · SQL | CSAT, resolution rate, quality and productivity |
-| Python Exploratory Data Analysis | pandas | Cleaning, summaries and visualizations |
+| Project | Tools | Business focus |
+| :--- | :--- | :--- |
+| Retail Sales Analysis | SQL · SQLite | Revenue by region and product, monthly growth |
+| Contact Center KPI Dashboard | Excel | Resolution rate, handle time, CSAT |
+| Customer Data Quality | Python · pandas | Deduplication, missing values, summaries |
 
-*Portfolio repositories will be linked here as they are published. Existing web development repositories remain available below.*
+These are AI-assisted learning projects using synthetic data, with reproducible steps and interview questions. I'm using them to strengthen my hands-on analytical skills.
 
-## Learning & simulations
+## 🎓 Learning & simulations
+
 - Jobaaj Learnings — Data Analytics training
 - Deloitte Australia — Data Analytics virtual job simulation (Forage)
 - Tata iQ — GenAI-powered Data Analytics job simulation (Forage)
 - Google Cloud BigQuery — planned learning and SQL practice
 
-## Connect
+## 🤝 Let's connect
+
 [LinkedIn](https://www.linkedin.com/in/atharvaarya/)
 
-I'm interested in opportunities where data helps teams improve decisions, reporting and customer experiences.
+Interested in opportunities where data helps teams improve decisions, reporting and customer experiences.
